@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Travel tech smartphone and scenic mountain route visual">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBE3FF"/>
+      <stop offset="52%" stop-color="#E2F0FF"/>
+      <stop offset="100%" stop-color="#FFF2E8"/>
+    </linearGradient>
+    <linearGradient id="mtn1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7E97C9"/>
+      <stop offset="100%" stop-color="#4A5D8F"/>
+    </linearGradient>
+    <linearGradient id="mtn2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5646E5" opacity="0.58"/>
+      <stop offset="100%" stop-color="#2D3559"/>
+    </linearGradient>
+    <filter id="phoneSh" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.22"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#skyBg)"/>
+  <!-- Warm sun -->
+  <circle cx="496" cy="108" r="48" fill="#FFD9C7"/>
+  <!-- Scenic mountains behind phone -->
+  <path d="M0,268 L128,162 L248,252 L392,138 L528,246 L640,174 L640,400 L0,400 Z" fill="url(#mtn1)"/>
+  <path d="M0,318 L164,228 L310,308 L468,214 L640,304 L640,400 L0,400 Z" fill="url(#mtn2)"/>
+  <path d="M0,338 Q220,318 420,342 T640,332 L640,400 L0,400 Z" fill="#1E1B2E" opacity="0.28"/>
+
+  <!-- Centered sleek phone showing route card -->
+  <g filter="url(#phoneSh)">
+    <rect x="242" y="54" width="156" height="292" rx="28" fill="#1E1B2E"/>
+    <rect x="252" y="64" width="136" height="272" rx="21" fill="#FBF7F1"/>
+    <!-- Dynamic notch -->
+    <rect x="296" y="72" width="48" height="10" rx="5" fill="#1E1B2E"/>
+    <!-- Mini map frame -->
+    <rect x="266" y="96" width="108" height="122" rx="14" fill="#D6E8FF"/>
+    <path d="M266,184 L298,144 L334,178 L374,132 L374,218 L266,218 Z" fill="#8BA8E2" opacity="0.65"/>
+    <!-- Route arc -->
+    <path d="M286,192 Q314,126 350,148" fill="none" stroke="#5646E5" stroke-width="3.5" stroke-dasharray="5 5" stroke-linecap="round"/>
+    <circle cx="286" cy="192" r="6" fill="#FF7A59" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="350" cy="148" r="6" fill="#5646E5" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Itinerary rows -->
+    <rect x="266" y="234" width="108" height="32" rx="10" fill="#FFFFFF" stroke="#E8E0D8"/>
+    <circle cx="282" cy="250" r="7" fill="#E4DEFF"/>
+    <rect x="298" y="244" width="56" height="6" rx="3" fill="#1E1B2E" opacity="0.7"/>
+    <rect x="298" y="254" width="38" height="4" rx="2" fill="#625D70" opacity="0.45"/>
+
+    <rect x="266" y="274" width="108" height="32" rx="10" fill="#FFFFFF" stroke="#E8E0D8"/>
+    <circle cx="282" cy="290" r="7" fill="#FFD9C7"/>
+    <rect x="298" y="284" width="48" height="6" rx="3" fill="#1E1B2E" opacity="0.7"/>
+    <rect x="298" y="294" width="60" height="4" rx="2" fill="#625D70" opacity="0.45"/>
+    <!-- Bottom bar -->
+    <rect x="296" y="320" width="48" height="4" rx="2" fill="#1E1B2E" opacity="0.24"/>
+  </g>
+</svg>

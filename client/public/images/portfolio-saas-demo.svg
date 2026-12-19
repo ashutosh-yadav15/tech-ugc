@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Abstract SaaS dashboard walkthrough visual">
+  <defs>
+    <linearGradient id="saasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE6DA"/>
+      <stop offset="55%" stop-color="#FFD9C7"/>
+      <stop offset="100%" stop-color="#FFF2EB"/>
+    </linearGradient>
+    <filter id="cardSh" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="0" dy="8"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.1"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#saasBg)"/>
+  <circle cx="110" cy="82" r="92" fill="#FFFFFF" opacity="0.46"/>
+  <circle cx="554" cy="340" r="106" fill="#E4DEFF" opacity="0.5"/>
+  <!-- Dashboard Frame -->
+  <g filter="url(#cardSh)">
+    <rect x="96" y="68" width="448" height="264" rx="24" fill="#FFFFFF" stroke="#1E1B2E" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+  <!-- Sidebar -->
+  <rect x="96" y="68" width="102" height="264" rx="24" fill="#FBF7F1"/>
+  <rect x="174" y="68" width="24" height="264" fill="#FBF7F1"/>
+  <line x1="198" y1="68" x2="198" y2="332" stroke="#E8E0D8" stroke-width="1.5"/>
+  <rect x="118" y="96" width="54" height="12" rx="6" fill="#5646E5"/>
+  <rect x="118" y="132" width="60" height="8" rx="4" fill="#E4DEFF"/>
+  <rect x="118" y="154" width="48" height="8" rx="4" fill="#E8E0D8"/>
+  <rect x="118" y="176" width="56" height="8" rx="4" fill="#E8E0D8"/>
+  <rect x="118" y="198" width="42" height="8" rx="4" fill="#E8E0D8"/>
+  <!-- Main area cards -->
+  <rect x="222" y="96" width="142" height="68" rx="14" fill="#E4DEFF" opacity="0.68"/>
+  <rect x="238" y="114" width="52" height="7" rx="3.5" fill="#5646E5" opacity="0.6"/>
+  <rect x="238" y="132" width="84" height="14" rx="7" fill="#1E1B2E" opacity="0.78"/>
+
+  <rect x="378" y="96" width="142" height="68" rx="14" fill="#DBEBDD" opacity="0.8"/>
+  <rect x="394" y="114" width="58" height="7" rx="3.5" fill="#32694A" opacity="0.6"/>
+  <rect x="394" y="132" width="76" height="14" rx="7" fill="#1E1B2E" opacity="0.78"/>
+
+  <!-- Chart block -->
+  <rect x="222" y="182" width="298" height="122" rx="16" fill="#FBF7F1" stroke="#E8E0D8"/>
+  <path d="M244,274 C284,264 304,224 344,236 C384,248 408,202 454,212 C474,216 488,204 500,198" fill="none" stroke="#5646E5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M244,274 C284,264 304,224 344,236 C384,248 408,202 454,212 C474,216 488,204 500,198 L500,286 L244,286 Z" fill="#5646E5" opacity="0.1"/>
+  <circle cx="344" cy="236" r="6" fill="#FFFFFF" stroke="#5646E5" stroke-width="3"/>
+  <circle cx="454" cy="212" r="6" fill="#FFFFFF" stroke="#FF7A59" stroke-width="3"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Minimalist wireless earbuds tech product story visual">
+  <defs>
+    <linearGradient id="techBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E4F1E6"/>
+      <stop offset="56%" stop-color="#DBEBDD"/>
+      <stop offset="100%" stop-color="#F1F6F0"/>
+    </linearGradient>
+    <linearGradient id="caseGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECE7DF"/>
+    </linearGradient>
+    <filter id="prodSh" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="14"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#techBg)"/>
+  <!-- Soft stone plinth -->
+  <ellipse cx="320" cy="300" rx="220" ry="44" fill="#C7D9C9" opacity="0.65"/>
+  <!-- Soft botanical shadows -->
+  <path d="M510,0 C490,72 522,126 572,158 L640,180 L640,0 Z" fill="#537A5B" opacity="0.1"/>
+  <path d="M40,340 C98,292 124,232 98,176 C126,204 148,274 128,340 Z" fill="#537A5B" opacity="0.08"/>
+
+  <!-- Charging case -->
+  <g filter="url(#prodSh)">
+    <rect x="206" y="138" width="228" height="148" rx="68" fill="url(#caseGrad)" stroke="#E3DDD4" stroke-width="2"/>
+    <line x1="218" y1="186" x2="422" y2="186" stroke="#DBD3C8" stroke-width="2"/>
+    <!-- Earbud silhouettes resting inside/around -->
+    <circle cx="282" cy="222" r="34" fill="#3E3A4B"/>
+    <circle cx="282" cy="222" r="14" fill="#23202E"/>
+    <circle cx="274" cy="214" r="4" fill="#FFFFFF" opacity="0.28"/>
+
+    <circle cx="358" cy="222" r="34" fill="#3E3A4B"/>
+    <circle cx="358" cy="222" r="14" fill="#23202E"/>
+    <circle cx="350" cy="214" r="4" fill="#FFFFFF" opacity="0.28"/>
+
+    <!-- Tiny LED indicator -->
+    <circle cx="320" cy="166" r="3.5" fill="#3EA573"/>
+  </g>
+</svg>

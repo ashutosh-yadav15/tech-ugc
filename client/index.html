@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashutosh Singh Yadav | Tech UGC Creator — Build by Ashu</title>
+    <meta
+      name="description"
+      content="Ashutosh Singh Yadav creates engaging UGC videos for AI tools, SaaS products, technology brands and travel tech. Explore his portfolio and enquire about collaborations."
+    />
+    <meta name="theme-color" content="#FBF7F1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#171522" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Canonical URL placeholder: update once the production domain is live -->
+    <!-- <link rel="canonical" href="https://yourdomain.com/" /> -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ashutosh Singh Yadav | Tech UGC Creator — Build by Ashu" />
+    <meta
+      property="og:description"
+      content="Tech UGC that feels human. AI, SaaS, technology and travel — made clear through honest, engaging short-form video."
+    />
+    <meta property="og:image" content="/images/hero-workspace.svg" />
+
+    <!-- Generic social preview card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ashutosh Singh Yadav | Tech UGC Creator — Build by Ashu" />
+    <meta
+      name="twitter:description"
+      content="Tech UGC that feels human. AI, SaaS, technology and travel — made clear through honest, engaging short-form video."
+    />
+    <meta name="twitter:image" content="/images/hero-workspace.svg" />
+
+    <!-- Fonts: DM Serif Display + DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured data (strictly accurate known creator details only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ashutosh Singh Yadav",
+        "alternateName": "Build by Ashu",
+        "jobTitle": "Tech UGC Creator",
+        "email": "mailto:talk.to.asy@gmail.com",
+        "description": "Engineering graduate and tech UGC creator making clear, relatable videos about AI tools, SaaS products, technology and travel.",
+        "knowsLanguage": ["English", "Hindi"],
+        "nationality": "IN",
+        "sameAs": [
+          "https://www.instagram.com/buildby.ashu/",
+          "https://www.youtube.com/@build.byashu"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        var STORAGE_KEY = "buildbyashu-theme";
+        var theme = "light";
+        try {
+          var saved = window.localStorage.getItem(STORAGE_KEY);
+          if (saved === "light" || saved === "dark") {
+            theme = saved;
+          } else if (
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches
+          ) {
+            theme = "dark";
+          }
+        } catch (e) {
+          if (
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches
+          ) {
+            theme = "dark";
+          }
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+import { Router } from "express";
+import { createContactEnquiry } from "../controllers/contact.controller.js";
+import { contactRateLimiter } from "../middleware/rateLimiter.js";
+
+export const contactRouter = Router();
+
+contactRouter.post("/", contactRateLimiter, createContactEnquiry);

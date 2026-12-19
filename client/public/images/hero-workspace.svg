@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="heroDeskTitle">
+  <title id="heroDeskTitle">Warm sunlit minimalist creator workspace illustration</title>
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F1E8"/>
+      <stop offset="55%" stop-color="#ECE3F8"/>
+      <stop offset="100%" stop-color="#FCE5D8"/>
+    </linearGradient>
+    <linearGradient id="deskGrad" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#E7D3BC"/>
+      <stop offset="50%" stop-color="#DEC6AA"/>
+      <stop offset="100%" stop-color="#D5B99A"/>
+    </linearGradient>
+    <linearGradient id="deskEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8A988"/>
+      <stop offset="100%" stop-color="#B59371"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B7ACFF"/>
+      <stop offset="48%" stop-color="#FFD9C7"/>
+      <stop offset="100%" stop-color="#A8D1FF"/>
+    </linearGradient>
+    <linearGradient id="screenGlare" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metalGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4D0DC"/>
+      <stop offset="50%" stop-color="#ECE9F2"/>
+      <stop offset="100%" stop-color="#C5C0CE"/>
+    </linearGradient>
+    <linearGradient id="baseGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAE7F0"/>
+      <stop offset="100%" stop-color="#C2BCCB"/>
+    </linearGradient>
+    <linearGradient id="potGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D99B78"/>
+      <stop offset="100%" stop-color="#B97352"/>
+    </linearGradient>
+    <linearGradient id="leafGrad1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#87AD8D"/>
+      <stop offset="100%" stop-color="#537A5B"/>
+    </linearGradient>
+    <linearGradient id="leafGrad2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9FC2A2"/>
+      <stop offset="100%" stop-color="#62896A"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.18" cy="0.16" r="0.65">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#FFF3E4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFF3E4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lensGrad" cx="0.38" cy="0.35" r="0.62">
+      <stop offset="0%" stop-color="#59507A"/>
+      <stop offset="52%" stop-color="#211D30"/>
+      <stop offset="100%" stop-color="#0E0C17"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="10" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.16"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="tightShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dx="0" dy="5"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.14"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background studio wall -->
+  <rect width="800" height="600" fill="url(#wallGrad)"/>
+
+  <!-- Subtle sunlit architectural window beams -->
+  <polygon points="0,0 320,0 180,430 0,430" fill="#FFFFFF" opacity="0.26"/>
+  <polygon points="365,0 500,0 360,430 225,430" fill="#FFFFFF" opacity="0.14"/>
+  <rect width="800" height="430" fill="url(#sunGlow)"/>
+
+  <!-- Framed minimalist wall print (abstract pastel hills) -->
+  <g filter="url(#tightShadow)">
+    <rect x="64" y="66" width="142" height="184" rx="8" fill="#FFFFFF" stroke="#E5DAD0" stroke-width="2"/>
+    <rect x="78" y="80" width="114" height="156" rx="2" fill="#FBF7F1"/>
+    <circle cx="152" cy="122" r="24" fill="#FFD9C7" opacity="0.9"/>
+    <path d="M78,198 Q112,158 148,184 T192,168 L192,236 L78,236 Z" fill="#E4DEFF"/>
+    <path d="M78,214 Q122,190 162,208 T192,196 L192,236 L78,236 Z" fill="#5646E5" opacity="0.22"/>
+  </g>
+
+  <!-- Soft wall sconce / ambient orb glow -->
+  <circle cx="670" cy="116" r="76" fill="#E4DEFF" opacity="0.45"/>
+  <circle cx="645" cy="148" r="44" fill="#FFD9C7" opacity="0.42"/>
+
+  <!-- Wooden Desk Surface -->
+  <path d="M0,402 Q400,392 800,402 L800,566 L0,566 Z" fill="url(#deskGrad)"/>
+  <rect x="0" y="564" width="800" height="36" fill="url(#deskEdge)"/>
+  <!-- Subtle horizontal wood grain lines -->
+  <path d="M0,444 Q240,438 480,446 T800,442" fill="none" stroke="#C8A988" stroke-width="1.2" opacity="0.32"/>
+  <path d="M0,498 Q310,492 590,502 T800,496" fill="none" stroke="#C8A988" stroke-width="1.2" opacity="0.26"/>
+  <path d="M0,536 Q260,530 560,538 T800,532" fill="none" stroke="#C8A988" stroke-width="1.2" opacity="0.22"/>
+
+  <!-- Woven desk mat -->
+  <rect x="190" y="426" width="420" height="92" rx="18" fill="#F2EADF" opacity="0.66" stroke="#E5D9CA" stroke-width="1.5"/>
+
+  <!-- Contact shadows on desk -->
+  <ellipse cx="142" cy="436" rx="68" ry="14" fill="#6F543E" opacity="0.16"/>
+  <ellipse cx="400" cy="466" rx="194" ry="18" fill="#6F543E" opacity="0.18"/>
+  <ellipse cx="660" cy="462" rx="76" ry="15" fill="#6F543E" opacity="0.18"/>
+  <ellipse cx="264" cy="498" rx="34" ry="9" fill="#6F543E" opacity="0.14"/>
+  <ellipse cx="526" cy="500" rx="54" ry="9" fill="#6F543E" opacity="0.14"/>
+
+  <!-- Ceramic plant pot & botanical leaves (left) -->
+  <g filter="url(#tightShadow)">
+    <!-- Leaves -->
+    <path d="M138,326 C100,296 74,250 96,216 C122,238 140,280 144,322 Z" fill="url(#leafGrad1)"/>
+    <path d="M142,324 C168,284 198,252 192,212 C164,228 144,274 138,320 Z" fill="url(#leafGrad2)"/>
+    <path d="M136,326 C124,278 134,224 148,194 C160,234 156,282 146,324 Z" fill="url(#leafGrad1)"/>
+    <path d="M134,332 C98,322 68,298 62,272 C92,276 120,302 136,326 Z" fill="url(#leafGrad2)"/>
+    <path d="M148,332 C180,318 206,294 214,270 C186,274 162,298 146,326 Z" fill="url(#leafGrad1)"/>
+    <!-- Leaf center veins -->
+    <path d="M141,320 Q122,276 100,224" fill="none" stroke="#DBEBDD" stroke-width="1.3" opacity="0.65"/>
+    <path d="M142,316 Q164,272 188,220" fill="none" stroke="#DBEBDD" stroke-width="1.3" opacity="0.65"/>
+    <path d="M142,322 Q144,264 148,202" fill="none" stroke="#DBEBDD" stroke-width="1.3" opacity="0.65"/>
+    <!-- Terracotta pot -->
+    <path d="M100,342 L184,342 L172,434 Q142,442 112,434 Z" fill="url(#potGrad)"/>
+    <rect x="94" y="328" width="96" height="18" rx="9" fill="#DF9E7B"/>
+    <line x1="100" y1="346" x2="184" y2="346" stroke="#9E5E40" stroke-width="2" opacity="0.35"/>
+  </g>
+
+  <!-- Open minimalist silver laptop (center focal point) -->
+  <g filter="url(#softShadow)">
+    <!-- Screen lid -->
+    <rect x="234" y="198" width="332" height="226" rx="18" fill="#1E1B2E" stroke="url(#metalGrad)" stroke-width="5"/>
+    <!-- Inner display -->
+    <rect x="249" y="213" width="302" height="192" rx="9" fill="url(#screenGrad)"/>
+    <!-- Soft abstract wallpaper shapes (no text/logos) -->
+    <circle cx="486" cy="264" r="54" fill="#FFFFFF" opacity="0.32"/>
+    <path d="M249,348 Q336,286 420,332 T551,302 L551,405 L249,405 Z" fill="#5646E5" opacity="0.22"/>
+    <path d="M249,372 Q352,326 444,364 T551,340 L551,405 L249,405 Z" fill="#1E1B2E" opacity="0.16"/>
+    <!-- Glassy floating UI card on screen (pure shapes) -->
+    <rect x="308" y="256" width="184" height="104" rx="14" fill="#FFFFFF" fill-opacity="0.52" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.5"/>
+    <circle cx="336" cy="284" r="11" fill="#5646E5" opacity="0.82"/>
+    <rect x="358" y="276" width="76" height="7" rx="3.5" fill="#1E1B2E" opacity="0.45"/>
+    <rect x="358" y="289" width="48" height="5" rx="2.5" fill="#1E1B2E" opacity="0.24"/>
+    <rect x="326" y="312" width="148" height="8" rx="4" fill="#5646E5" opacity="0.18"/>
+    <rect x="326" y="312" width="92" height="8" rx="4" fill="#5646E5" opacity="0.62"/>
+    <rect x="326" y="330" width="66" height="14" rx="7" fill="#1E1B2E" opacity="0.78"/>
+    <!-- Screen diagonal glare -->
+    <rect x="249" y="213" width="302" height="192" rx="9" fill="url(#screenGlare)"/>
+    <!-- Camera dot -->
+    <circle cx="400" cy="205.5" r="2.5" fill="#46415E"/>
+    <!-- Laptop deck base -->
+    <path d="M226,422 L574,422 L598,452 Q599,460 589,460 L211,460 Q201,460 202,452 Z" fill="url(#baseGrad)"/>
+    <path d="M242,428 L558,428 L572,445 L228,445 Z" fill="#C9C3D3" opacity="0.58"/>
+    <rect x="364" y="447" width="72" height="6" rx="3" fill="#B1AABF" opacity="0.7"/>
+    <!-- Thumb notch -->
+    <rect x="378" y="422" width="44" height="5" rx="2.5" fill="#B1AABF"/>
+  </g>
+
+  <!-- Compact mirrorless camera (right) -->
+  <g filter="url(#tightShadow)">
+    <!-- Body -->
+    <rect x="596" y="366" width="132" height="90" rx="16" fill="#211D30"/>
+    <!-- Leatherette grip band -->
+    <rect x="596" y="384" width="132" height="58" fill="#2D283E"/>
+    <!-- Silver top plate -->
+    <path d="M598,378 Q598,364 614,364 L710,364 Q726,364 726,378 L726,386 L598,386 Z" fill="url(#metalGrad)"/>
+    <!-- Viewfinder hump -->
+    <path d="M634,364 L644,344 L682,344 L692,364 Z" fill="url(#metalGrad)"/>
+    <rect x="650" y="350" width="26" height="6" rx="3" fill="#46415E"/>
+    <!-- Dials -->
+    <rect x="608" y="356" width="16" height="8" rx="2" fill="#9E98AE"/>
+    <rect x="698" y="354" width="18" height="10" rx="2" fill="#9E98AE"/>
+    <circle cx="716" cy="376" r="4" fill="#FF7A59"/>
+    <!-- Lens barrel -->
+    <circle cx="654" cy="414" r="36" fill="#13101E" stroke="#4D4764" stroke-width="4"/>
+    <circle cx="654" cy="414" r="28" fill="url(#lensGrad)" stroke="#7F7896" stroke-width="1.5"/>
+    <circle cx="654" cy="414" r="14" fill="#191627"/>
+    <!-- Subtle lens reflections -->
+    <circle cx="644" cy="404" r="5" fill="#B7ACFF" opacity="0.58"/>
+    <circle cx="662" cy="422" r="3" fill="#FFD9C7" opacity="0.45"/>
+    <circle cx="649" cy="409" r="2" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+
+  <!-- Minimalist white wireless earbuds case (front-left) -->
+  <g filter="url(#tightShadow)">
+    <rect x="234" y="472" width="58" height="26" rx="13" fill="#FFFFFF" stroke="#E8E0D8" stroke-width="1.5"/>
+    <line x1="242" y1="482" x2="284" y2="482" stroke="#E2D9D0" stroke-width="1.5"/>
+    <circle cx="263" cy="490" r="2.2" fill="#56C38E"/>
+  </g>
+
+  <!-- Linen notebook and sleek pen (front-center-right) -->
+  <g filter="url(#tightShadow)">
+    <path d="M468,480 L586,474 L594,506 L474,512 Z" fill="#FBF7F1" stroke="#E4DACF" stroke-width="1.5"/>
+    <path d="M474,512 L594,506 L594,514 L474,520 Z" fill="#DDD2C5"/>
+    <!-- Elastic band -->
+    <line x1="564" y1="475" x2="572" y2="508" stroke="#5646E5" stroke-width="3" opacity="0.62"/>
+    <!-- Minimalist pen -->
+    <line x1="484" y1="470" x2="562" y2="466" stroke="#1E1B2E" stroke-width="5" stroke-linecap="round"/>
+    <line x1="554" y1="466.5" x2="564" y2="466" stroke="#FF7A59" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Small warm ceramic espresso cup (far right edge) -->
+  <g filter="url(#tightShadow)">
+    <path d="M744,442 L788,442 L782,482 Q766,488 750,482 Z" fill="#FBF7F1" stroke="#E4D9CE" stroke-width="1.5"/>
+    <ellipse cx="766" cy="442" rx="22" ry="5" fill="#B58360"/>
+    <path d="M786,450 C798,450 798,470 784,472" fill="none" stroke="#FBF7F1" stroke-width="4"/>
+  </g>
+
+  <!-- Gentle sparkle accent dots -->
+  <path d="M594,168 L597,178 L607,181 L597,184 L594,194 L591,184 L581,181 L591,178 Z" fill="#5646E5" opacity="0.34"/>
+  <path d="M236,154 L238,161 L245,163 L238,165 L236,172 L234,165 L227,163 L234,161 Z" fill="#FF7A59" opacity="0.45"/>
+</svg>

@@ -1,0 +1,132 @@
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Core palette */
+  --color-bg: #FBF7F1;          /* warm cream page canvas */
+  --color-surface: #FFFFFF;     /* cards and fields */
+  --color-surface-alt: #F2EADF; /* alternate section / sand */
+  --color-surface-glass: rgba(251, 247, 241, 0.84);
+  --color-chip-bg: rgba(255, 255, 255, 0.94);
+
+  --color-text: #1E1B2E;        /* primary ink */
+  --color-text-muted: #5C576B;  /* WCAG AA >= 6:1 on cream & white */
+  --color-text-subtle: #6B657A;
+  --color-border: #E8E0D8;
+  --color-border-strong: #D6CBBF;
+
+  /* Accent & pastels */
+  --color-primary: #5646E5;     /* indigo */
+  --color-primary-hover: #4535CF;
+  --color-primary-soft: rgba(86, 70, 229, 0.1);
+  --color-primary-fg: #FFFFFF;
+
+  --color-lilac: #E4DEFF;
+  --color-peach: #FFD9C7;
+  --color-coral: #D95738;       /* darkened slightly for AA text contrast on cream */
+  --color-coral-accent: #FF7A59;
+  --color-sage: #DBEBDD;
+  --color-sky: #D6E8FF;
+
+  /* Dark ink card surfaces */
+  --color-ink-card: #1E1B2E;
+  --color-ink-card-surface: #28243C;
+  --color-ink-card-border: rgba(251, 247, 241, 0.14);
+  --color-ink-card-text: #FBF7F1;
+  --color-ink-card-muted: #C8C2D8;
+
+  /* Semantic feedback */
+  --color-error: #C23B2B;
+  --color-error-bg: #FDECE9;
+  --color-success: #1D6E48;
+  --color-success-bg: #E6F4EC;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 36px rgba(45, 35, 75, 0.08);
+  --shadow-card-hover: 0 18px 42px rgba(45, 35, 75, 0.13);
+  --shadow-chip: 0 10px 26px rgba(45, 35, 75, 0.1);
+  --shadow-focus: 0 0 0 3px rgba(86, 70, 229, 0.28);
+
+  /* Gradients */
+  --gradient-signature: linear-gradient(110deg, #E4DEFF 0%, #FFD9C7 52%, #D6E8FF 100%);
+  --gradient-hero-wash: radial-gradient(circle at 78% 36%, rgba(228, 222, 255, 0.72), rgba(255, 217, 199, 0.45) 42%, rgba(251, 247, 241, 0) 74%);
+  --gradient-text: linear-gradient(100deg, #5646E5, #7E61E6 55%, #E06647);
+
+  /* Typography */
+  --font-display: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Radii */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --radius-pill: 9999px;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --header-height: 76px;
+  --page-pad-desktop: 44px;
+  --page-pad-tablet: 30px;
+  --page-pad-mobile: 20px;
+
+  /* Z-index layers */
+  --z-header: 50;
+  --z-menu: 60;
+  --z-sticky-cta: 40;
+  --z-dialog: 80;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Core palette — art-directed deep plum ink */
+  --color-bg: #171522;          /* deep plum ink */
+  --color-surface: #211E30;     /* elevated card */
+  --color-surface-alt: #2A263B;
+  --color-surface-glass: rgba(23, 21, 34, 0.86);
+  --color-chip-bg: rgba(33, 30, 48, 0.94);
+
+  --color-text: #F7F3FF;
+  --color-text-muted: #C2BDD0;
+  --color-text-subtle: #A9A2BC;
+  --color-border: #3B354D;
+  --color-border-strong: #4F4766;
+
+  /* Accent & pastels */
+  --color-primary: #A99BFF;
+  --color-primary-hover: #C1B7FF;
+  --color-primary-soft: rgba(169, 155, 255, 0.16);
+  --color-primary-fg: #171522;
+
+  --color-lilac: #3B3458;
+  --color-peach: #51392F;
+  --color-coral: #FF9C84;
+  --color-coral-accent: #FF967E;
+  --color-sage: #30483E;
+  --color-sky: #293D59;
+
+  /* Dark ink card surfaces */
+  --color-ink-card: #0F0D18;
+  --color-ink-card-surface: #1B1829;
+  --color-ink-card-border: rgba(247, 243, 255, 0.12);
+  --color-ink-card-text: #F7F3FF;
+  --color-ink-card-muted: #BEB8CE;
+
+  /* Semantic feedback */
+  --color-error: #FF9B8E;
+  --color-error-bg: rgba(255, 118, 102, 0.14);
+  --color-success: #7EE2B3;
+  --color-success-bg: rgba(70, 198, 138, 0.14);
+
+  /* Shadows */
+  --shadow-soft: 0 14px 40px rgba(0, 0, 0, 0.24);
+  --shadow-card-hover: 0 20px 48px rgba(0, 0, 0, 0.36);
+  --shadow-chip: 0 12px 28px rgba(0, 0, 0, 0.32);
+  --shadow-focus: 0 0 0 3px rgba(169, 155, 255, 0.36);
+
+  /* Gradients */
+  --gradient-signature: linear-gradient(110deg, #3B3458 0%, #51392F 52%, #293D59 100%);
+  --gradient-hero-wash: radial-gradient(circle at 78% 36%, rgba(92, 75, 148, 0.42), rgba(112, 73, 58, 0.26) 42%, rgba(23, 21, 34, 0) 74%);
+  --gradient-text: linear-gradient(100deg, #B7ACFF, #D8B9FF 55%, #FFAD96);
+}
